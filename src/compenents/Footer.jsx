@@ -21,9 +21,16 @@ export default function Footer() {
         <div>
           <h3>Réseaux</h3>
           <ul>
-            <li><a href="#">GitHub</a></li>
-            <li><a href="#">LinkedIn</a></li>
-            <li><a href="#">Twitter</a></li>
+            <a href="https://github.com" target="_blank" rel="noreferrer">
+  GitHub
+</a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+  LinkedIn
+</a>
+            <a href="https://twitter.com" target="_blank" rel="noreferrer">
+  Twitter
+</a>
+
           </ul>
         </div>
       </div>
