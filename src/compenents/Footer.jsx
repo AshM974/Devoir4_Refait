@@ -1,3 +1,6 @@
+import { Link } from "react-router-dom";
+
+
 export default function Footer() {
   return (
     <footer>
@@ -10,11 +13,11 @@ export default function Footer() {
         <div>
           <h3>Liens</h3>
           <ul>
-            <li><a href="/">Accueil</a></li>
-            <li><a href="/services">Services</a></li>
-            <li><a href="/portfolio">Portfolio</a></li>
-            <li><a href="/contact">Contact</a></li>
-            <li><a href="/mentions-legales">Mentions légales</a></li>
+            <li><Link to="/">Accueil</Link></li>
+            <li><Link to="/services">Services</Link></li>
+            <li><Link to="/portfolio">Portfolio</Link></li>
+            <li><Link to="/contact">Contact</Link></li>
+            <li><Link to="/mentions-legales">Mentions légales</Link></li>
           </ul>
         </div>
 

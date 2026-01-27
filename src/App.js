@@ -1,16 +1,29 @@
+import {BrowserRouter, Routes, Route} from "react-router-dom";
 import Footer from "./compenents/Footer";
 import Header from "./compenents/Header";
 
 
+import Home from "./pages/Home";
+import Services from "./pages/Services";
+import Portfolio from "./pages/Portfolio";
+import Contact from "./pages/Contact";
+import MentionsLegales from "./pages/MentionsLegales";
+
 function App() {
   return (
-    <div>
-      <Header />
-      <main>
-        <h1>Portfolio</h1>
-      </main>
-      <Footer />
-    </div>
+    <BrowserRouter>
+        <Header />
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/portfolio" element={<Portfolio />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/mentions-legales" element={<MentionsLegales />} />
+          </Routes>
+        </main>
+        <Footer />
+    </BrowserRouter>
   );
 }
 
