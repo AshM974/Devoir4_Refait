@@ -1,9 +1,30 @@
+import { useState } from "react";
+import Modal from "../compenents/Modal";
+
 export default function Home() {
+  const [open, setOpen] = useState(false);
+
   return (
     <div>
       <section id='hero'>
         <h1>John Doe</h1>
         <p>Développeur Web</p>
+
+        <button onClick={() => setOpen(true)}>
+          Profil GitHub
+        </button>
+
+        <Modal
+          isOpen={open}
+          onClose={() => setOpen(false)}
+          title="Profil GitHub"
+        >
+          <p>Retrouve  :</p>
+          <a href="https://github.com" target="_blank" rel="noreferrer">
+            Voir GitHub
+          </a>
+        </Modal>
+
       </section>
 
       <section id='about'>
