@@ -1,4 +1,4 @@
-import ProjectCard from "../compenents/ProjectCard";
+import ProjectCard from "../components/ProjectCard";
 
 export default function Portfolio() {
   const projects = [

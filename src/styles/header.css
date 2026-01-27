@@ -1,0 +1,43 @@
+/* Responsive */
+
+@media (max-width: 900px) {
+  .header-nav {
+    display: none;
+  }
+}
+
+
+header {
+    background-color: black;
+}
+
+.header-container{
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo{
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.header-nav{
+    display: flex;
+    gap: 20px;
+}
+
+.header-link{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.header-link:hover, .header-link:active {
+    opacity: 1;
+    text-decoration: underline;
+}
