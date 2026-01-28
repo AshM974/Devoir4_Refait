@@ -1,18 +1,20 @@
 import { useState} from "react";
 import Modal from "./Modal";
 
-import banner from "../images/banner.jpg"; 
+import "../styles/banner.css";
 
 
 export default function Banner() {
     const [open, setOpen] = useState(false);
     return (
-        <section>
-        <img src={banner} alt="Bannière" />
-        
-        <button type="button" onClick={() => setOpen(true)}>
-            Profil GitHub
-            </button>
+        <section className="banner">
+            <div className="banner-container">
+                <h1>Bienvenue sur mon portfolio</h1>
+                <p>Découvrez mes projets et compétences en développement web.</p>
+                <button type="button" onClick={() => setOpen(true)}>
+                Profil GitHub
+                </button>
+            </div>
 
         <Modal 
             isOpen={open} 
