@@ -5,20 +5,20 @@ import "../styles/banner.css";
 
 
 export default function Banner() {
-    const [open, setOpen] = useState(false);
+    const [isOpen, setIsOpen] = useState(false);
     return (
         <section className="banner">
             <div className="banner-container">
                 <h1>Bienvenue sur mon portfolio</h1>
                 <p>Découvrez mes projets et compétences en développement web.</p>
-                <button type="button" onClick={() => setOpen(true)}>
+                <button type="button" onClick={() => setIsOpen(true)}>
                 Profil GitHub
                 </button>
             </div>
 
         <Modal 
-            isOpen={open} 
-            onClose={() => setOpen(false)}
+            isOpen={isOpen} 
+            onClose={() => setIsOpen(false)}
             title="Mon profil GitHub"
         >
             <p>Vous pouvez consulter mon profil GitHub en cliquant sur le lien ci-dessous :</p>

@@ -11,7 +11,6 @@
   background-repeat: no-repeat;
   position: relative;
   height: 520px;
-    opacity: 0.6;
   display: flex;
   align-items: center;
 }
@@ -38,13 +37,14 @@
 }
 
 .banner-container p{
-    opacity: 0.9;
+    
     margin-bottom: 24px;
 }
 
 
 .banner-container button{
     padding: 10px 16px;
+    background-color:#dc3545;
     border:none;
     border-radius: 6px;
     cursor: pointer;
