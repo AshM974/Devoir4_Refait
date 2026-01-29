@@ -28,6 +28,7 @@ export default function Portfolio() {
   }
 
   return (
+    
     <main className="portfolio">
       <section className="portfolio-hero">
         <div className="portfolio-hero__overlay">
@@ -83,5 +84,9 @@ export default function Portfolio() {
         )}
       </Modal>
     </main>
+
+
+
+  
   );
 }

@@ -10,7 +10,7 @@ import Contact from "./pages/Contact";
 import MentionsLegales from "./pages/MentionsLegales";
 
 import "./styles/global.css";
-import "./styles/banner.css";
+import "./styles/logo.css";
 import "./styles/home.css";
 
 

@@ -1,13 +1,13 @@
-import Banner from "../components/Banner.jsx";
 import johnDoe from "../images/john-doe-about.jpg";
+import Logo from "../components/Logo.jsx";
 
 import '../styles/home.css';
 
 export default function Home() {
   return (
     <div className="Home">
-        <Banner />
-
+        <Logo/>
+        
       <section className="Home-container">
         <div className="Home-card">
           <div className="cardGauche">
