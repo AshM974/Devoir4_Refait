@@ -23,11 +23,11 @@ Le design est réalisé en CSS avec l’aide de Bootstrap pour les icônes et ce
 
 ### Récupérer le projet sur GitHub :
 
-git clone
+git clone https://github.com/AshM974/Devoir4_Refait.git
 
 ### Selectionner le dossier : 
 
-cd 
+cd Devoir4_Refait
 
 ### Installer les dépendances
 
