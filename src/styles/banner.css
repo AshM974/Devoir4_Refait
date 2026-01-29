@@ -1,0 +1,51 @@
+
+/* TODO RESPONSIVE BANNER
+- réduire la hauteur (ex: 300px)
+- bouton plus haut sur mobile
+*/
+
+.banner {
+  background-image: url("../images/hero-bg.jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  height: 520px;
+  display: flex;
+  align-items: center;
+}
+
+.banner::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.45);
+}
+
+
+.banner-container{
+    margin:  0 auto;
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.banner-container h1{
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.banner-container p{
+    
+    margin-bottom: 24px;
+}
+
+
+.banner-container button{
+    padding: 10px 16px;
+    background-color:#dc3545;
+    border:none;
+    border-radius: 6px;
+    cursor: pointer;
+}

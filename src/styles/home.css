@@ -1,0 +1,111 @@
+
+
+/* HOME */
+.Home {
+  background: #f5f5f5;
+}
+
+/* Conteneur principal sous la bannière */
+.Home-container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 40px 0 60px;
+}
+
+/* Carte blanche (À propos + Compétences) */
+.Home-card {
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+/* Titres + ligne bleue */
+.container-titre h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.container-titre::after {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 100%;
+  background: #0d6efd;
+  margin: 12px 0 18px;
+}
+
+/* À PROPOS */
+.about-img img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.about-text p {
+  margin: 0 0 14px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* COMPÉTENCES */
+.skills-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skills-haut {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.skills-bas {
+  height: 10px;
+  background: #e9ecef;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.skills-bas > div {
+  height: 100%;
+  border-radius: 999px;
+}
+
+/* Barres */
+.skill-html  { width: 90%; background: #dc3545; }
+.skill-css   { width: 80%; background: #0dcaf0; }
+.skill-js    { width: 70%; background: #ffc107; }
+.skill-php   { width: 60%; background: #198754; }
+.skill-react { width: 50%; background: #0d6efd; }
+
+
+/*Respnsive*/
+
+/* Tablet*/
+@media (max-width: 992px) {
+  .Home-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*Mobile */ 
+
+@media (max-width: 600px) {
+  .Home-card { padding: 18px; }
+  .about-img img { height: 180px; }
+}

@@ -1,0 +1,80 @@
+header {
+    background-color: black;
+}
+
+.header-container{
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-logo{
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav{
+    display: flex;
+    gap: 20px;
+}
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.85;
+    transition: opacity 0.3s;
+}
+
+.nav a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* Menu BURGER */
+
+.burger {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  color: white;
+  z-index: 1001;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .burger { 
+    display: block; 
+  }
+
+  .nav {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: black;
+    padding: 20px;
+    z-index: 1000;
+  }
+
+  .nav--open {
+    display: flex;
+  }
+
+  .nav a {
+    font-size: 16px;
+  }
+}
