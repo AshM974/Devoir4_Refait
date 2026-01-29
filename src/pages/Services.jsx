@@ -21,23 +21,31 @@ export default function Services() {
 
           <div className="services-grid">
             <article className="service-card">
+              <i className="bi bi-brush"></i>
               <h3 className="service-card__title">UX Design</h3>
               <p className="service-card__text">
-                Conception d’interfaces claires et efficaces.
+                L'UX Design est une discipline qui consiste à concevoir des produits (sites web, applications mobiles, logiciels, objets connectés, etc..) 
+                en plaçant l'utilisateur au centre des préoccupations. 
+                L'objectif est de rendre l'expérience utilisateur la plus  fluide et agréable possible.
               </p>
             </article>
 
             <article className="service-card">
+              <i className="bi bi-code-slash"></i>
               <h3 className="service-card__title">Développement Web</h3>
               <p className="service-card__text">
-                Création de sites modernes et performants.
+                Le développement de sites web consiste à créer des sites internets en utilisant des languages de programmation 
+                (HTML, CSS, Javascript, PHP, etc..) et des frameworks(Bootstrap, React, Angular,etc..).
               </p>
             </article>
 
             <article className="service-card">
+              <i className="bi bi-search"></i>
               <h3 className="service-card__title">Référencement</h3>
               <p className="service-card__text">
-                Optimisation SEO pour améliorer la visibilité.
+                Le référencement naturel (SEO) est une technique qui consiste à optimiser un site web pour le faire remonter
+                dans les résultats des recherche de moteurs de recherche (Google, Bing, Yahoo, etc.). L'objectif est d'attirer
+                un maximum de visiteurs qualifiés sur le site.
               </p>
             </article>
           </div>

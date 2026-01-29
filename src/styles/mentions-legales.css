@@ -3,72 +3,121 @@
   margin: 0 auto;
 }
 
-/* HERO */
+/* HERO comme l'image : titre centré + ligne bleue */
 .mentions-hero {
-  height: 240px;
-  background-image: url("../images/hero-bg.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  position: relative;
-  display: flex;
-  align-items: center;
+  padding: 55px 0 25px;
+  background: #fff;
 }
 
-.mentions-hero__overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0,0,0,0.55);
-  display: flex;
-  align-items: center;
+.mentions-hero__content {
+  text-align: center;
 }
 
 .mentions-hero__title {
-  color: #fff;
   margin: 0;
-  font-size: 36px;
+  font-size: 42px;
+  font-weight: 700;
+  color: #111;
 }
 
-/* CONTENT */
+.mentions-hero__line {
+  height: 4px;
+  width: 420px;
+  background: #0d6efd;
+  margin: 18px auto 0;
+}
+
+/* Section */
 .mentions-section {
-  padding: 60px 0;
+  padding: 35px 0 70px;
 }
 
+/* Carte accordéon */
 .mentions-card {
   background: #fff;
+  border: 1px solid #e9ecef;
   border-radius: 6px;
-  padding: 28px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
 
-.mentions-card h2 {
-  margin: 24px 0 10px;
-  font-size: 20px;
+/* Item (onglet) */
+.mentions-item {
+  border-top: 1px solid #e9ecef;
 }
 
-.mentions-card h2:first-child {
-  margin-top: 0;
+.mentions-item:first-child {
+  border-top: none;
 }
 
-.mentions-card p {
+/* Header cliquable */
+.mentions-trigger {
+  width: 100%;
+  padding: 14px 18px;
+  background: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.mentions-item.is-open .mentions-trigger {
+  background: #cfe2ff; /* bleu clair comme sur l'image */
+}
+
+/* Icon chevron */
+.mentions-trigger i {
+  font-size: 18px;
+}
+
+/* Panel */
+.mentions-panel {
+  background: #fff;
+}
+
+.mentions-panel__inner {
+  padding: 16px 18px 18px;
+  border-top: 1px solid #e9ecef;
+}
+
+.mentions-panel__title {
   margin: 0 0 10px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Lignes coordonnées */
+.mentions-row {
+  margin: 6px 0;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  color: #222;
+}
+
+.mentions-row i {
+  margin-top: 2px;
+  font-size: 16px;
+}
+
+.mentions-text {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #222;
   line-height: 1.5;
-  color: #333;
 }
 
+.mentions-link {
+  color: #0d6efd;
+  text-decoration: underline;
+}
 
-
-/*Respnsive*/
-
-/* Tablet*/
+/* Responsive */
 @media (max-width: 992px) {
-  .mentions-card {
-    padding: 20px;
+  .mentions-hero__line {
+    width: 280px;
   }
-}
-
-/* Mobile*/ 
-@media (max-width: 600px) {
-  .mentions-hero { height: 200px; }
-  .mentions-hero__title { font-size: 28px; }
 }
