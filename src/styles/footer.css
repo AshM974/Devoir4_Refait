@@ -17,6 +17,7 @@ footer{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 24px;
+    margin-left: 200px;
 }
 
 .footer-titre{
