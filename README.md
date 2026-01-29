@@ -31,9 +31,9 @@ cd Devoir4_Refait
 
 ### Installer les dépendances
 
-npm install
-npm bootstrap
-npm install bootstrap-icons
+* npm install
+* npm install bootstrap
+* npm install bootstrap-icons
 
 ### Lancer le projet :
 
